@@ -13,7 +13,7 @@ trigger:
 #       - feature
 
 variables:
-  app_service_connection: secret-sc
+  app_service_connection: service_connection
   resource_group: sudheer_ado_storage
   storage_account: qsd
   container_name: adocon
