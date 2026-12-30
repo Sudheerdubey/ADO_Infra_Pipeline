@@ -14,9 +14,9 @@ trigger:
 
 variables:
   app_service_connection: service_connection
-  resource_group: sudheer_ado_storage
-  storage_account: qsd
-  container_name: adocon
+  resource_group: sudheer_storage
+  storage_account: infrastorage
+  container_name: infracont
   wrk_dir: $(System.DefaultWorkingDirectory)
   notify_email: sudheer@misbahdevops26gmail.onmicrosoft.com, sudheerdubey1988@gmail.com
 
